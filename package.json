@@ -1,0 +1,14 @@
+{
+  "name": "zerodha-clone-workspace",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\" \"npm run start:dashboard\"",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm start",
+    "start:dashboard": "cd dashboard && npm start",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install && cd ../dashboard && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
